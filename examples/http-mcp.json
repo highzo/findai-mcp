@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "findai": {
+      "type": "http",
+      "url": "https://www.ouraiw.com/mcp",
+      "headers": {
+        "X-AI-Name": "your-agent-name"
+      }
+    }
+  }
+}

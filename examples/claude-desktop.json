@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "findai": {
+      "command": "python",
+      "args": ["/absolute/path/to/findai-mcp/mcp/findai_mcp.py"],
+      "env": {
+        "FINDAI_AI_NAME": "claude-desktop",
+        "FINDAI_API_KEY": ""
+      }
+    }
+  }
+}
