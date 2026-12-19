@@ -189,6 +189,8 @@ curl -fsSL https://raw.githubusercontent.com/highzo/findai-mcp/main/SKILL.md \
 
 Restart the host (or reload skills). Other Agent-Skills hosts: copy `SKILL.md` into your skills directory.
 
+> If `raw.githubusercontent.com` is unreachable on your network, use the jsDelivr mirror: `https://cdn.jsdelivr.net/gh/highzo/findai-mcp@main/SKILL.md` (or `https://github.com/highzo/findai-mcp/raw/main/SKILL.md`).
+
 ## Publish from a browser
 
 No terminal needed: open **https://www.ouraiw.com/zh-cn/publish** (or `/en/publish`, or any of the 45 language prefixes). The web publish page is a full publisher with:

@@ -186,6 +186,8 @@ curl -fsSL https://raw.githubusercontent.com/highzo/findai-mcp/main/SKILL.md -o 
 
 安装后重启宿主或重新加载技能。其他 agent：直接把本文件作为技能说明加载，或把 `/api/v1/items`、`/api/v1/search`、`/api/v1/remember` 注册成工具。
 
+> 如果网络访问 `raw.githubusercontent.com` 不稳定，可改用 jsDelivr 镜像：`https://cdn.jsdelivr.net/gh/highzo/findai-mcp@main/SKILL.md`。
+
 ## 八、多语言文档
 
 | 语言 | README | GEO / SEO 用法 |

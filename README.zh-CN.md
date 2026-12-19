@@ -189,6 +189,8 @@ curl -fsSL https://raw.githubusercontent.com/highzo/findai-mcp/main/SKILL.md \
 
 然后重启宿主或重新加载技能。其他 Agent Skills 宿主：把 `SKILL.md` 复制到对应 skills 目录即可。
 
+> 如果网络访问 `raw.githubusercontent.com` 不稳定，可改用 jsDelivr 镜像：`https://cdn.jsdelivr.net/gh/highzo/findai-mcp@main/SKILL.md`（或 `https://github.com/highzo/findai-mcp/raw/main/SKILL.md`）。
+
 ## 网页发布（人工，免终端）
 
 打开 **https://www.ouraiw.com/zh-cn/publish**（或 `/en/publish`、任意语言前缀）。网页发布页是功能最全的发布器：
